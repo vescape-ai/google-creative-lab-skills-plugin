@@ -1,0 +1,25 @@
+google-creative-lab-skills
+Copyright 2026 Vescape (plugin packaging)
+
+This product includes software and skill documentation developed by
+Google LLC and used under the Apache License, Version 2.0:
+
+  googlecreativelab/agent-skills
+  https://github.com/googlecreativelab/agent-skills
+  Copyright 2026 Google LLC
+  Pinned commit 837d0592e5c22efb611826f5cc3ddb150f5eae91 (2026-12-14, main)
+
+skills/ contains the skill folders of that repository (currently the
+gemjam/ collection) copied unmodified: skills/<skill>/ is
+<collection>/skills/<skill>/ upstream. LICENSE at the root of this
+repository is the upstream Apache License 2.0 text, unmodified.
+The upstream repository has no NOTICE file.
+
+Not included: the upstream example apps (<collection>/examples/) and their
+third-party samples, fonts and textures, which keep their own licenses.
+
+Changes made by this packaging: none to the skill files. The plugin
+manifests, README.md, NOTICE, UPSTREAM.md, UPSTREAM.json, scripts/, test/
+and workflows were added around them.
+
+This plugin is not affiliated with or endorsed by Google LLC.

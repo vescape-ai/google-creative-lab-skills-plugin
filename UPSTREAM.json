@@ -1,0 +1,53 @@
+{
+  "repository": "https://github.com/googlecreativelab/agent-skills",
+  "branch": "main",
+  "commit": "837d0592e5c22efb611826f5cc3ddb150f5eae91",
+  "commitDate": "2026-12-14T19:55:37Z",
+  "license": "Apache-2.0",
+  "copyright": "Copyright 2026 Google LLC",
+  "discovery": "원본 루트의 하위 폴더 중 skills/<skill>/SKILL.md 가 있는 폴더를 컬렉션으로 보고, 그 스킬 폴더를 skills/<skill>/ 로 한 글자도 고치지 않고 복사한다.",
+  "collections": {
+    "gemjam": [
+      "audio-harmonic-analysis",
+      "interactive-piano-keyboard",
+      "llm-symbolic-music-generation",
+      "midi-capture-and-assessment",
+      "piano-roll-visualization",
+      "sheet-music-engraving",
+      "symbolic-midi-and-theory",
+      "web-audio-synth-transport"
+    ]
+  },
+  "skills": {
+    "audio-harmonic-analysis": "gemjam/skills/audio-harmonic-analysis",
+    "interactive-piano-keyboard": "gemjam/skills/interactive-piano-keyboard",
+    "llm-symbolic-music-generation": "gemjam/skills/llm-symbolic-music-generation",
+    "midi-capture-and-assessment": "gemjam/skills/midi-capture-and-assessment",
+    "piano-roll-visualization": "gemjam/skills/piano-roll-visualization",
+    "sheet-music-engraving": "gemjam/skills/sheet-music-engraving",
+    "symbolic-midi-and-theory": "gemjam/skills/symbolic-midi-and-theory",
+    "web-audio-synth-transport": "gemjam/skills/web-audio-synth-transport"
+  },
+  "files": {
+    "skills/audio-harmonic-analysis/SKILL.md": "c204d1fbb0d94e74ec72c042d0ca532c2426194af257058044f379cbb933486a",
+    "skills/audio-harmonic-analysis/references/chroma-chord-matching-and-stem-grounding.md": "37045ab594e97f6130a4722bd8d8ce94376bd45117ee4dbde3b8206aa2b2eae0",
+    "skills/interactive-piano-keyboard/SKILL.md": "da33cf17ae8b815f45cc7670a1217d7f5506353a74ea0e95aa825379cf65016f",
+    "skills/interactive-piano-keyboard/references/keyboard-geometry-and-webmidi.md": "936e8c5e620aab5428d9b5b88bbbacad9ac270fabcaf9d2a332901d9e5eb130b",
+    "skills/llm-symbolic-music-generation/SKILL.md": "d201c1ada36784a14e8d516f2e1715930e1a1e61a02051177a6d76f783ca7925",
+    "skills/llm-symbolic-music-generation/references/prompt-contracts-and-auto-routing.md": "93c5707e98a0e63be52c6b2eae0fd2e479d5409a80fe2455421507174f511577",
+    "skills/llm-symbolic-music-generation/references/sampled-ensemble-arranging.md": "13d46b6350ae4377821dc128c5940f9497d8fb0349782d59281beb38e55416e5",
+    "skills/llm-symbolic-music-generation/resources/agent-schemas.json": "b241d8f6c291c965377986c19ff29548ca281539cc5a09e519fd1550dd1f1139",
+    "skills/midi-capture-and-assessment/SKILL.md": "73062918e543b94ee48ce61046d77afa3e34e4ddc03427f3b8fb2788cbb2f3ee",
+    "skills/midi-capture-and-assessment/references/live-recording-and-grading.md": "107c0310c81b0422c749d9eb8a0f86368cdc5a1e0eeb3295819b8813b3100788",
+    "skills/piano-roll-visualization/SKILL.md": "09e7e665433930098dd3056acdb37883f2b8a1d89cabeb25ed2c7f28080ffad8",
+    "skills/piano-roll-visualization/references/piano-roll-geometry-and-scrubbing.md": "b653092884ef08db0944038277741def39027d6ee5b8c6f6fabb63031edf0030",
+    "skills/sheet-music-engraving/SKILL.md": "6637d08f127466e785532ee31b8bfd6ddff86b42081646519a08eb3c97f33608",
+    "skills/sheet-music-engraving/references/rhythmic-decomposition-and-voice-splitting.md": "e2c21fdbc04ab0f8891b9e380a720131f1bc2ff0ea2239f2d6de11f258759efd",
+    "skills/symbolic-midi-and-theory/SKILL.md": "6245d6292da9931d59ab5aa17339b1283065add77388329cf921ade742e96c96",
+    "skills/symbolic-midi-and-theory/references/pitch-spelling-and-key-detection.md": "0256495d5ea379579052c3c131736a321dbed736f0001899c71779c5d37603e9",
+    "skills/symbolic-midi-and-theory/resources/clip-schema.json": "f9bf38faa365d3809413442c6a3b8a72299d0311259b7b7721cee5d5a58615d7",
+    "skills/symbolic-midi-and-theory/scripts/validate-clip.mjs": "3347a291af57d2c1f26d6de97b0beb812843f7118dae19bb933341e5a46a5ef2",
+    "skills/web-audio-synth-transport/SKILL.md": "87659f9d0e4c59110f488fffc0778eaa6a235710f8163703eb0a6b44f2583be9",
+    "skills/web-audio-synth-transport/references/tone-engine-and-transport-sync.md": "25803f147dd6b380d3d1cd08dfeeef4e0ef040530f7b9206a37b778c89314b59"
+  }
+}

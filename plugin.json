@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-creative-lab-skills",
+  "version": "0.1.0",
+  "description": "Google Creative Lab의 agent-skills(github.com/googlecreativelab/agent-skills, Apache-2.0 © Google LLC)를 고치지 않고 옮긴(wrap) 스킬 전용 플러그인입니다. 현재 GemJam 컬렉션의 음악·오디오 스킬 8개를 담았습니다: 기호 MIDI·음악 이론, 악보 조판(VexFlow), 피아노 롤, Web Audio 신스·트랜스포트, 인터랙티브 피아노 건반·Web MIDI, MIDI 녹음·연주 평가, LLM 기호 음악 생성, 오디오 화성 분석. 특정 모델 전용이 아니며 MCP 서버나 API 키가 필요 없습니다. Google과 제휴하거나 Google이 보증한 플러그인이 아닙니다.",
+  "author": {
+    "name": "Google LLC — 원작, Vescape — wrap",
+    "url": "https://github.com/vescape-ai/google-creative-lab-skills-plugin"
+  },
+  "homepage": "https://github.com/vescape-ai/google-creative-lab-skills-plugin",
+  "repository": "https://github.com/vescape-ai/google-creative-lab-skills-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "music",
+    "audio",
+    "midi",
+    "music-theory",
+    "piano-roll",
+    "sheet-music",
+    "web-audio",
+    "gemjam",
+    "google-creative-lab",
+    "skills"
+  ],
+  "extensions": {
+    "com.cursor.plugin": {
+      "displayName": "Google Creative Lab 스킬 — GemJam 음악·오디오 (agent-skills wrap)"
+    }
+  }
+}
