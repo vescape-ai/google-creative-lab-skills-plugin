@@ -11,6 +11,27 @@
 
 아직 팀 마켓플레이스에는 등록하지 않았습니다.
 
+### Claude Code
+
+```text
+/plugin marketplace add vescape-ai/google-creative-lab-skills-plugin
+/plugin install google-creative-lab-skills@google-creative-lab-skills-plugin
+```
+
+```bash
+claude plugin marketplace add vescape-ai/google-creative-lab-skills-plugin
+claude plugin install google-creative-lab-skills@google-creative-lab-skills-plugin
+```
+
+### Codex CLI
+
+```bash
+codex plugin marketplace add vescape-ai/google-creative-lab-skills-plugin
+codex plugin add google-creative-lab-skills@google-creative-lab-skills-plugin
+```
+
+Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작합니다. 스킬 전용 플러그인이므로 추가 설정 없이 그대로 동작합니다.
+
 ## 스킬 8개 (GemJam)
 
 | 스킬 | 쓰는 곳 |
